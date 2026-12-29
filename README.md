@@ -1,5 +1,7 @@
 # Arduino Music Player
 
+https://github.com/user-attachments/assets/82ac9a22-36a0-4c48-83f1-de849ffd11a7
+
 ## Connections
 
 |Pin|Usage|
